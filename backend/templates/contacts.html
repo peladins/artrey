@@ -1,0 +1,70 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>ArtRey — Контакты</title>
+ <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+
+<header class="header">
+  <div class="header__overlay"></div>
+
+  <div class="header__top">
+    <div class="logo" id="logo">ArtRey</div>
+
+    <nav class="nav">
+      <a href="{% url 'works' %}">Работы</a>
+      <a href="{% url 'about' %}">О себе</a>
+      <a href="{% url 'contacts' %}">Контакты</a>
+    </nav>
+  </div>
+
+  <h1 class="header__title">ПОРТФОЛИО ХУДОЖНИКА</h1>
+</header>
+
+
+<main class="contacts-simple">
+
+  <div class="contacts-list">
+  <div class="contact-pill">
+    <span class="icon">📞</span>
+    <span>{{ contacts.phone }}</span>
+  </div>
+
+  <div class="contact-pill">
+    <span class="icon">✈️</span>
+    <span>{{ contacts.telegram }}</span>
+  </div>
+
+  <div class="contact-pill">
+    <span class="icon">💬</span>
+    <span>{{ contacts.whatsapp }}</span>
+  </div>
+
+  <div class="contact-pill">
+    <span class="icon">📱</span>
+    <span>{{ contacts.extra_phone }}</span>
+  </div>
+
+  <div class="contact-pill wide">
+    <span class="icon">✉️</span>
+    <span>{{ contacts.email }}</span>
+  </div>
+</div>
+
+</main>
+
+<footer class="footer">
+  <div class="footer__logo">ArtRey</div>
+<div class="footer__contacts">
+  <span>📍 {{ contacts.city }}</span>
+  <span>✉️ {{ contacts.email }}</span>
+  <span>📞 {{ contacts.phone }}</span>
+</div>
+</footer>
+
+<script src="{% static 'js/home.js' %}"></script>
+</body>
+</html>

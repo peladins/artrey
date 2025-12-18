@@ -1,0 +1,122 @@
+.view {
+  display: none;
+}
+
+.view:not(.hidden) {
+  display: block;
+}
+
+.hidden {
+  display: none;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Inter, sans-serif;
+  background: #f5f5f5;
+  color: #111;
+}
+
+.login-page {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.login-page .login-box {
+  background: #fff;
+  padding: 30px;
+  width: 320px;
+  border-radius: 8px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+.login-page .login-box h2 {
+  margin-bottom: 20px;
+  text-align: center;
+}
+.login-page .login-box input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+}
+.login-page .login-box button {
+  width: 100%;
+  padding: 12px;
+  background: #000;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+
+.sidebar {
+  position: fixed;
+  width: 220px;
+  height: 100vh;
+  background: #222;
+  padding: 20px;
+}
+.sidebar h2 {
+  color: #fff;
+  margin-bottom: 20px;
+}
+.sidebar a {
+  display: block;
+  color: #fff;
+  margin-bottom: 12px;
+  text-decoration: none;
+  opacity: 0.8;
+}
+.sidebar a:hover {
+  opacity: 1;
+}
+
+.content {
+  margin-left: 240px;
+  padding: 30px;
+}
+.content h1 {
+  margin-bottom: 20px;
+}
+
+.card {
+  background: #fff;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.card button {
+  margin-left: 6px;
+  cursor: pointer;
+}
+
+.chat-box {
+  background: #fff;
+  height: 400px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+}
+.chat-box .messages {
+  flex: 1;
+  padding: 15px;
+  overflow-y: auto;
+}
+.chat-box .input {
+  display: flex;
+  padding: 10px;
+}
+.chat-box .input input {
+  flex: 1;
+  padding: 10px;
+}
+.chat-box .input button {
+  padding: 10px 15px;
+}/*# sourceMappingURL=admin.css.map */

@@ -1,0 +1,20 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Login</title>
+  <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body class="login-page">
+
+<form class="login-box" onsubmit="login(event)">
+  <h2>Вход администратора</h2>
+  <input id="email" type="email" placeholder="Email" required>
+  <input id="password" type="password" placeholder="Пароль" required>
+  <button type="submit">Войти</button>
+</form>
+
+<script src="{% static 'js/admin.js' %}"></script>
+</body>
+</html>

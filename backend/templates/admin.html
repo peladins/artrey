@@ -1,0 +1,45 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Panel</title>
+  <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+
+<nav class="sidebar">
+  <h2>ArtRey</h2>
+  <a onclick="navigate('dashboard')">Главная</a>
+  <a onclick="navigate('artworks')">Работы</a>
+  <a onclick="navigate('pages')">Страницы</a>
+  <a onclick="navigate('messages')">Сообщения</a>
+  <a onclick="logout()">Выйти</a>
+</nav>
+
+<main class="content">
+
+  <section id="dashboard" class="view">
+    <h1>Панель управления</h1>
+  </section>
+
+  <section id="artworks" class="view hidden">
+    <h1>Работы</h1>
+    <div id="artworksList"></div>
+  </section>
+
+  <section id="pages" class="view hidden">
+    <h1>Страницы</h1>
+    <div id="pagesList"></div>
+  </section>
+
+  <section id="messages" class="view hidden">
+    <h1>Сообщения</h1>
+    <div id="messagesList"></div>
+  </section>
+
+</main>
+
+<script src="{% static 'js/admin.js' %}"></script>
+</body>
+</html>

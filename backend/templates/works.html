@@ -1,0 +1,62 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>ArtRey — Мои работы</title>
+  <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+
+<header class="header">
+  <div class="header__overlay"></div>
+
+  <div class="header__top">
+    <div class="logo" id="logo">ArtRey</div>
+
+    <nav class="nav">
+      <a href="{% url 'works' %}">Работы</a>
+      <a href="{% url 'about' %}">О себе</a>
+      <a href="{% url 'contacts' %}">Контакты</a>
+    </nav>
+  </div>
+
+  <h1 class="header__title">ПОРТФОЛИО ХУДОЖНИКА</h1>
+</header>
+
+
+<main class="works-page">
+
+  <h1 class="page-title">МОИ РАБОТЫ</h1>
+  <h2> Живопись и графика
+  <div class="slider-track" id="paint">
+  {% for art in paint %}
+    <div class="card">
+      <img src="{{ art.image.url }}">
+      <span>{{ art.title }}</span>
+    </div>
+  {% endfor %}
+</div>
+<h2> Ручные работы
+<div class="slider-track" id="handmade">
+  {% for art in handmade %}
+    <div class="card">
+      <img src="{{ art.image.url }}">
+      <span>{{ art.title }}</span>
+    </div>
+  {% endfor %}
+</div>
+
+</main>
+
+<footer class="footer">
+  <div class="footer__logo">ArtRey</div>
+<div class="footer__contacts">
+  <span>📍 {{ contacts.city }}</span>
+  <span>✉️ {{ contacts.email }}</span>
+  <span>📞 {{ contacts.phone }}</span>
+</div>
+</footer>
+<script src="{% static 'js/home.js' %}"></script>
+</body>
+</html>

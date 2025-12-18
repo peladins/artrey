@@ -1,0 +1,96 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>ArtRey — О себе</title>
+<link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+
+<header class="header">
+  <div class="header__overlay"></div>
+
+  <div class="header__top">
+    <div class="logo" id="logo">ArtRey</div>
+
+    <nav class="nav">
+      <a href="{% url 'works' %}">Работы</a>
+      <a href="{% url 'about' %}">О себе</a>
+      <a href="{% url 'contacts' %}">Контакты</a>
+    </nav>
+  </div>
+
+  <h1 class="header__title">ПОРТФОЛИО ХУДОЖНИКА</h1>
+</header>
+
+<main>
+
+<section class="about">
+  <div class="about__photo">
+    <img src="/static/media/Сигнер Андрей.png" alt="Сигнер Андрей">
+  </div>
+
+  <div class="about__text">
+    <h1>
+      <span>СИГНЕР АНДРЕЙ</span>
+      <small>— молодой художник и мастер декоративно-прикладного творчества.</small>
+    </h1>
+
+    <p>
+      Мне 21 год, и я уже несколько лет развиваюсь в сфере изобразительного искусства.
+      Окончил колледж культуры и искусства в Ульяновске, где получил фундаментальные
+      знания и опыт, а сейчас продолжаю обучение как графический дизайнер,
+      расширяя своё творческое видение.
+    </p>
+
+    <p>
+      За это время создал множество картин и ручных работ, экспериментируя
+      с материалами, фактурами и стилями.
+    </p>
+
+    <p>
+      В своих работах стремлюсь передать атмосферу, эмоцию, историю —
+      будь то живописное полотно или предмет декоративного искусства.
+      Постоянно ищу новые направления, вдохновение и формы самовыражения.
+    </p>
+  </div>
+</section>
+
+<section class="works">
+  <h2>ПОСЛЕДНИЕ РАБОТЫ</h2>
+
+  <div class="works__slider">
+    <div class="works__track" id="worksTrack">
+      <div class="work">
+        <img src="/static/media/переулок лос.png">
+        <span>Переулок в Лос-Анджелес</span>
+      </div>
+
+      <div class="work">
+        <img src="/static/media/Водопад в горах.png">
+        <span>Водопад в горах</span>
+      </div>
+
+      <div class="work">
+        <img src="/static/media/the walking dead.png">
+        <span>Инсталляция “The walking dead”</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+ <footer class="footer">
+  <div class="footer__logo">ArtRey</div>
+<div class="footer__contacts">
+  <span>📍 {{ contacts.city }}</span>
+  <span>✉️ {{ contacts.email }}</span>
+  <span>📞 {{ contacts.phone }}</span>
+</div>
+</footer>
+
+<script src="{% static 'js/home.js' %}"></script>
+</body>
+</html>

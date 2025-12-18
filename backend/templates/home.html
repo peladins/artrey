@@ -1,0 +1,68 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>ArtRey — Портфолио художника</title>
+  <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+
+<header class="header">
+  <div class="header__overlay"></div>
+
+  <div class="header__top">
+  <div class="logo" id="logo">ArtRey</div>
+
+    <nav class="nav">
+      <a href="{% url 'works' %}">Работы</a>
+      <a href="{% url 'about' %}">О себе</a>
+      <a href="{% url 'contacts' %}">Контакты</a>
+    </nav>
+  </div>
+
+  <h1 class="header__title">ПОРТФОЛИО ХУДОЖНИКА</h1>
+</header>
+
+<main class="welcome">
+  <div class="welcome__content">
+    <h2>Добро пожаловать</h2>
+
+    <p>
+      <strong>ArtRey</strong> — пространство, где искусство оживает в каждой детали.
+      Здесь собрана коллекция картин и уникальных ручных работ,
+      созданных с вдохновением и вниманием к миру вокруг.
+    </p>
+
+    <p>
+      На сайте вы сможете познакомиться с творческим взглядом автора,
+      изучить его историю и связаться напрямую.
+    </p>
+
+    <p>
+      Все работы представлены в удобной галерее,
+      которая регулярно пополняется новыми произведениями.
+    </p>
+  </div>
+
+  <div class="welcome__slider">
+    <img id="slideImage" src="" alt="Работа">
+    <div class="slider__caption">Книга ручной работы “Глаз солнца”</div>
+
+    <div class="slider__controls">
+      <button onclick="prevSlide()">←</button>
+      <button onclick="nextSlide()">→</button>
+    </div>
+  </div>
+</main>
+<footer class="footer">
+  <div class="footer__logo">ArtRey</div>
+<div class="footer__contacts">
+  <span>📍 {{ contacts.city }}</span>
+  <span>✉️ {{ contacts.email }}</span>
+  <span>📞 {{ contacts.phone }}</span>
+</div>
+</footer>
+<script src="{% static 'js/home.js' %}"></script>
+</body>
+</html>
